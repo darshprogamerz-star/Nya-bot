@@ -1,13 +1,13 @@
 {
   "name": "DGBHAIKANOKAR",
   "bot-account": {
-    "username": "STARTERSMP",
+    "username": "TAKENMC",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "startersmp.falixsrv.me",
-    "port": 37200,
+    "ip": "takenmc.play.hosting",
+    "port": ,
     "version": "1.20.1",
     "try-creative": false
   },
