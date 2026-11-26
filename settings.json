@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "takenmc.play.hosting",
+    "ip": "takenmc.mcsh.gg",
     "port": ,
     "version": "1.20.1",
     "try-creative": false
