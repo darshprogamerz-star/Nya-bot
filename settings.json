@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "takenmc.mcsh.gg",
-    "port": ,
+    "ip": "takenmc.play.hosting",
+    "port": 25565,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -33,7 +33,7 @@
       "messages": [
         "WELCOME TO STARTER SMP EVERYONE",
         "Subscribe to D.G GAMERZ502!",
-        "Remind rules of starter smp"
+        "guys please go to this server takenmc.mcsh.gg"
       ]
     },
     "chat-log": true,
