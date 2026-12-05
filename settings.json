@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 100,
+      "repeat-delay": 10,
       "messages": [
-        "WELCOME TO GODXKING SMP",
-        "Subscribe to GODXKING_VC!",
-        "guys ENJOY"
+        "GOD TERA OK NAM SHIWAYE",
+        "Vishal tera khel khtam",
+        "guys vishal ka khel khtan"
       ]
     },
     "chat-log": true,
